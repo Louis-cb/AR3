@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageAmmoCondition</class>
+ <widget class="QWidget" name="PageAmmoCondition">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>541</width><height>397</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PageAmmoCondition</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_AmmoCondition">
+   <property name="geometry">
+    <rect><x>23</x><y>19</y><width>261</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>报告弹药条件：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_UNITCODE">
+   <property name="geometry">
+    <rect><x>19</x><y>63</y><width>182</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>作战单位编码：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_BOMBTYPE">
+   <property name="geometry">
+    <rect><x>19</x><y>107</y><width>126</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>弹种：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_BOMBWEIGHT">
+   <property name="geometry">
+    <rect><x>19</x><y>147</y><width>126</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>弹重：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_CHARGEWEIGHT">
+   <property name="geometry">
+    <rect><x>19</x><y>187</y><width>126</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>装药量：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_CHARGETEMP">
+   <property name="geometry">
+    <rect><x>19</x><y>226</y><width>126</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>药温：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>285</x><y>147</y><width>21</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>kg</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>285</x><y>187</y><width>21</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>kg</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>285</x><y>229</y><width>21</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>°</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_UNITCODE">
+   <property name="geometry">
+    <rect><x>215</x><y>63</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_BOMBWEIGHT">
+   <property name="geometry">
+    <rect><x>149</x><y>142</y><width>131</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_CHARGEWEIGHT">
+   <property name="geometry">
+    <rect><x>149</x><y>182</y><width>131</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_CHARGETEMP">
+   <property name="geometry">
+    <rect><x>149</x><y>222</y><width>131</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_BOMBTYPE">
+   <property name="geometry">
+    <rect><x>149</x><y>103</y><width>131</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SENDDATA">
+   <property name="geometry">
+    <rect><x>147</x><y>275</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送数据(S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_Btn_Exit">
+   <property name="geometry">
+    <rect><x>355</x><y>275</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

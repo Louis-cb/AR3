@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MsgCtrl</class>
+ <widget class="QDialog" name="MsgCtrl">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>950</width><height>772</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>MsgCtrl</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QGroupBox" name="IDC_STATIC_MSGTYPE">
+   <property name="geometry">
+    <rect><x>16</x><y>19</y><width>427</width><height>553</height></rect>
+   </property>
+   <property name="title"><string>报文列表</string></property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_ListContent">
+   <property name="geometry">
+    <rect><x>464</x><y>19</y><width>471</width><height>481</height></rect>
+   </property>
+   <property name="title"><string>报文内容</string></property>
+  </widget>
+  <widget class="QPlainTextEdit" name="IDC_EDIT_RECMSGCOTENT">
+   <property name="geometry">
+    <rect><x>478</x><y>44</y><width>457</width><height>446</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QTableWidget" name="IDC_LIST_RECMSG">
+   <property name="geometry">
+    <rect><x>26</x><y>44</y><width>408</width><height>518</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_Test">
+   <property name="geometry">
+    <rect><x>749</x><y>506</y><width>154</width><height>33</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="text"><string>调试(&amp;T)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_DEL_ALL">
+   <property name="geometry">
+    <rect><x>509</x><y>546</y><width>154</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>删除所有报文(&amp;D)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUT_GX">
+   <property name="geometry">
+    <rect><x>749</x><y>546</y><width>154</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>插入共享内存(&amp;I)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_DEL_Change">
+   <property name="geometry">
+    <rect><x>509</x><y>506</y><width>154</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>删除所选报文(&amp;C)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

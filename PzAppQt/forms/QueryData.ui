@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>QueryData</class>
+ <widget class="QDialog" name="QueryData">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>626</width><height>382</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>QueryData</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>20</x><y>10</y><width>88</width><height>20</height></rect>
+   </property>
+   <property name="text"><string>查询方式：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>352</x><y>10</y><width>82</width><height>20</height></rect>
+   </property>
+   <property name="text"><string>报文编号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>40</x><y>44</y><width>82</width><height>20</height></rect>
+   </property>
+   <property name="text"><string>开始时间：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>354</x><y>44</y><width>82</width><height>20</height></rect>
+   </property>
+   <property name="text"><string>结束时间：</string></property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_QUERYTYPE">
+   <property name="geometry">
+    <rect><x>114</x><y>8</y><width>174</width><height>24</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_TASKNUM">
+   <property name="geometry">
+    <rect><x>450</x><y>8</y><width>92</width><height>24</height></rect>
+   </property>
+  </widget>
+  <widget class="QDateTimeEdit" name="IDC_DATETIMEPICKER_BEGIN">
+   <property name="geometry">
+    <rect><x>136</x><y>42</y><width>140</width><height>26</height></rect>
+   </property>
+   <property name="displayFormat"><string>yyyy-MM-dd HH:mm:ss</string></property>
+  </widget>
+  <widget class="QDateTimeEdit" name="IDC_DATETIMEPICKER_END">
+   <property name="geometry">
+    <rect><x>450</x><y>42</y><width>140</width><height>26</height></rect>
+   </property>
+   <property name="displayFormat"><string>yyyy-MM-dd HH:mm:ss</string></property>
+  </widget>
+  <widget class="QTableWidget" name="IDC_LIST_QUERYDATA">
+   <property name="geometry">
+    <rect><x>2</x><y>112</y><width>618</width><height>260</height></rect>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="IDC_CHECK_MSGNUM">
+   <property name="geometry">
+    <rect><x>326</x><y>6</y><width>16</width><height>26</height></rect>
+   </property>
+   <property name="text"><string></string></property>
+  </widget>
+  <widget class="QCheckBox" name="IDC_CHECK_STARTTIME">
+   <property name="geometry">
+    <rect><x>20</x><y>40</y><width>16</width><height>26</height></rect>
+   </property>
+   <property name="text"><string></string></property>
+  </widget>
+  <widget class="QCheckBox" name="IDC_CHECK_ENDTIME">
+   <property name="geometry">
+    <rect><x>326</x><y>40</y><width>16</width><height>26</height></rect>
+   </property>
+   <property name="text"><string></string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_QUERY">
+   <property name="geometry">
+    <rect><x>344</x><y>84</y><width>68</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>查询(F)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>464</x><y>84</y><width>68</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>退出</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON1">
+   <property name="geometry">
+    <rect><x>234</x><y>84</y><width>84</width><height>22</height></rect>
+   </property>
+   <property name="text"><string>连接数据库</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

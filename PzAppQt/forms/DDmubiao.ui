@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DDmubiao</class>
+ <widget class="QDialog" name="DDmubiao">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>552</width><height>378</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>DDmubiao</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>10</pointsize>
+   </font>
+  </property>
+  <widget class="QGroupBox" name="IDC_STATIC_ZD">
+   <property name="geometry">
+    <rect><x>425</x><y>102</y><width>113</width><height>85</height></rect>
+   </property>
+   <property name="title"><string>阵地</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>38</x><y>310</y><width>18</width><height>13</height></rect>
+   </property>
+   <property name="text"><string>X:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>38</x><y>338</y><width>18</width><height>13</height></rect>
+   </property>
+   <property name="text"><string>Y:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>307</x><y>310</y><width>18</width><height>13</height></rect>
+   </property>
+   <property name="text"><string>B:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>307</x><y>338</y><width>18</width><height>13</height></rect>
+   </property>
+   <property name="text"><string>L:</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_MyX">
+   <property name="geometry">
+    <rect><x>60</x><y>307</y><width>83</width><height>21</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_MyY">
+   <property name="geometry">
+    <rect><x>60</x><y>333</y><width>83</width><height>21</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_MyL">
+   <property name="geometry">
+    <rect><x>328</x><y>333</y><width>83</width><height>21</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_MyB">
+   <property name="geometry">
+    <rect><x>328</x><y>307</y><width>83</width><height>21</height></rect>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="IDC_CUSTOM_DDmubiao">
+   <property name="geometry">
+    <rect><x>12</x><y>12</y><width>403</width><height>278</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDOK">
+   <property name="geometry">
+    <rect><x>433</x><y>12</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>OK(&amp;O)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDCANCEL">
+   <property name="geometry">
+    <rect><x>433</x><y>40</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>Cancel(&amp;C)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_ZDFromGNSS">
+   <property name="geometry">
+    <rect><x>433</x><y>123</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>From GNSS(&amp;G)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_ZDFromINS">
+   <property name="geometry">
+    <rect><x>433</x><y>157</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>From INS(&amp;I)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_XYtoBL">
+   <property name="geometry">
+    <rect><x>178</x><y>307</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>&gt;&gt;</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_BLtoXY">
+   <property name="geometry">
+    <rect><x>178</x><y>333</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>&lt;&lt;</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_MapShow">
+   <property name="geometry">
+    <rect><x>433</x><y>205</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>图上显示(&amp;S)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

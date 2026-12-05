@@ -1,0 +1,41 @@
+# GitLab CI 版：云端 Linux 编译 + 界面/地图冒烟自检
+# 产物：artifacts 里的 smoke_map.png / smoke.log
+stages: [build, smoke]
+
+image: ubuntu:22.04
+
+variables:
+  QT_QPA_PLATFORM: offscreen
+
+before_script:
+  - apt-get update -qq
+  - DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends
+      build-essential qtbase5-dev qt5-qmake qtbase5-dev-tools libqt5serialport5-dev libqt5sql5-sqlite fonts-wqy-zenhei
+
+build-linux:
+  stage: build
+  script:
+    - cd PzAppQt
+    - mkdir -p build-ci && cd build-ci
+    - qmake ../PzAppQt.pro CONFIG+=release
+    - make -j"$(nproc)"
+  artifacts:
+    paths: [PzAppQt/build-ci/PzAppQt]
+    expire_in: 1 day
+
+smoke-gui-map:
+  stage: smoke
+  dependencies: [build-linux]
+  script:
+    - export PZ_DATA_DIR="$PWD/PzAppQt/data"
+    - export PZ_SMOKE_WKS="$PZ_DATA_DIR/map/Rwanda_ci.wks"
+    - export PZ_SMOKE_PNG="$PWD/PzAppQt/build-ci/smoke_map.png"
+    - ./PzAppQt/build-ci/PzAppQt 2>&1 | tee PzAppQt/build-ci/smoke.log
+    - test -s "$PZ_SMOKE_PNG"
+    - grep -q "RESULT OK" PzAppQt/build-ci/smoke.log
+  artifacts:
+    paths:
+      - PzAppQt/build-ci/smoke_map.png
+      - PzAppQt/build-ci/smoke.log
+    when: always
+    expire_in: 7 days

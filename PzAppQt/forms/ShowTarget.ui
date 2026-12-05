@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ShowTarget</class>
+ <widget class="QDialog" name="ShowTarget">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>954</width><height>434</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>ShowTarget</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QGroupBox" name="IDC_STATIC_Target">
+   <property name="geometry">
+    <rect><x>2</x><y>6</y><width>948</width><height>402</height></rect>
+   </property>
+   <property name="title"><string>目标参数：</string></property>
+  </widget>
+  <widget class="QTableWidget" name="IDC_GRID_SHOWTARGET">
+   <property name="geometry">
+    <rect><x>2</x><y>32</y><width>948</width><height>324</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>804</x><y>368</y><width>126</width><height>22</height></rect>
+   </property>
+   <property name="text"><string>退出（目标）</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

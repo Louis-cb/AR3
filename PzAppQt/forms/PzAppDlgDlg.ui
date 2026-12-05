@@ -1,0 +1,644 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PzAppDlgDlg</class>
+ <widget class="QWidget" name="PzAppDlgDlg">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>959</width>
+    <height>674</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>PzAppDlgDlg</string>
+  </property>
+  <widget class="QWidget" name="IDC_MSCOMM1" native="true">
+   <property name="geometry">
+    <rect>
+     <x>555</x>
+     <y>481</y>
+     <width>35</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="visible">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_Show1">
+   <property name="geometry">
+    <rect>
+     <x>7</x>
+     <y>19</y>
+     <width>378</width>
+     <height>345</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>火炮当前状态</string>
+   </property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_Show2">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>19</y>
+     <width>481</width>
+     <height>345</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>自检结果</string>
+   </property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_Show3">
+   <property name="geometry">
+    <rect>
+     <x>7</x>
+     <y>383</y>
+     <width>863</width>
+     <height>212</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>当前任务参数</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Gun_HQ">
+   <property name="geometry">
+    <rect>
+     <x>28</x>
+     <y>54</y>
+     <width>82</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>横倾：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Gun_ZQ">
+   <property name="geometry">
+    <rect>
+     <x>28</x>
+     <y>93</y>
+     <width>93</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>纵倾：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Gun_DXFW">
+   <property name="geometry">
+    <rect>
+     <x>28</x>
+     <y>133</y>
+     <width>119</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>定向管方位：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_DXBC">
+   <property name="geometry">
+    <rect>
+     <x>28</x>
+     <y>173</y>
+     <width>119</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>定向管表尺：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Gun">
+   <property name="geometry">
+    <rect>
+     <x>28</x>
+     <y>252</y>
+     <width>77</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>炮车</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_CTBX">
+   <property name="geometry">
+    <rect>
+     <x>28</x>
+     <y>212</y>
+     <width>119</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>车体定向角：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_GunX">
+   <property name="geometry">
+    <rect>
+     <x>121</x>
+     <y>252</y>
+     <width>42</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>X：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Y">
+   <property name="geometry">
+    <rect>
+     <x>121</x>
+     <y>287</y>
+     <width>42</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Y：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_H">
+   <property name="geometry">
+    <rect>
+     <x>121</x>
+     <y>324</y>
+     <width>42</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>H：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Check_HKJ">
+   <property name="geometry">
+    <rect>
+     <x>401</x>
+     <y>56</y>
+     <width>201</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>火 控 计 算 机：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Check_SD">
+   <property name="geometry">
+    <rect>
+     <x>401</x>
+     <y>100</y>
+     <width>201</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>随  动  系  统：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Check_GD">
+   <property name="geometry">
+    <rect>
+     <x>401</x>
+     <y>145</y>
+     <width>201</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>惯  导  装  置：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Check_RYW">
+   <property name="geometry">
+    <rect>
+     <x>401</x>
+     <y>189</y>
+     <width>201</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>左箱 药温 装置：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Check_DMFK">
+   <property name="geometry">
+    <rect>
+     <x>401</x>
+     <y>278</y>
+     <width>201</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>地面 发控 装置：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Check_GNSS">
+   <property name="geometry">
+    <rect>
+     <x>401</x>
+     <y>322</y>
+     <width>201</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>G N S S 装  置：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Target">
+   <property name="geometry">
+    <rect>
+     <x>21</x>
+     <y>415</y>
+     <width>231</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>目标编号：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Position">
+   <property name="geometry">
+    <rect>
+     <x>21</x>
+     <y>453</y>
+     <width>247</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>阵地编号：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Rocket">
+   <property name="geometry">
+    <rect>
+     <x>21</x>
+     <y>488</y>
+     <width>231</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>弹    数：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Rocket_Type">
+   <property name="geometry">
+    <rect>
+     <x>21</x>
+     <y>523</y>
+     <width>231</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>弹    种：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_JiZSX">
+   <property name="geometry">
+    <rect>
+     <x>21</x>
+     <y>560</y>
+     <width>231</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>基准射向：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_HQVAL">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>54</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_DXGFW">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>133</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_ZQVAL">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>93</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_DXGBC">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>173</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_CTBXJ">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>212</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_PPX">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>252</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_PPY">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>287</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_PPH">
+   <property name="geometry">
+    <rect>
+     <x>184</x>
+     <y>324</y>
+     <width>133</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_FIRECOM">
+   <property name="geometry">
+    <rect>
+     <x>637</x>
+     <y>56</y>
+     <width>77</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#c0c0c0;border:1px solid #808080;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_SD">
+   <property name="geometry">
+    <rect>
+     <x>637</x>
+     <y>100</y>
+     <width>77</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#c0c0c0;border:1px solid #808080;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_GD">
+   <property name="geometry">
+    <rect>
+     <x>637</x>
+     <y>145</y>
+     <width>77</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#c0c0c0;border:1px solid #808080;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_RYW">
+   <property name="geometry">
+    <rect>
+     <x>637</x>
+     <y>189</y>
+     <width>77</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#c0c0c0;border:1px solid #808080;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_GNDCTRL">
+   <property name="geometry">
+    <rect>
+     <x>637</x>
+     <y>278</y>
+     <width>77</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#c0c0c0;border:1px solid #808080;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_GNSS">
+   <property name="geometry">
+    <rect>
+     <x>637</x>
+     <y>322</y>
+     <width>77</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#c0c0c0;border:1px solid #808080;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_TarNum">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>415</y>
+     <width>490</width>
+     <height>19</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>M000</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_PosNum">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>453</y>
+     <width>112</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>00</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_RocketNum">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>488</y>
+     <width>112</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>00</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_RocketType">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>523</y>
+     <width>112</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>FD280</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_JZSX">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>560</y>
+     <width>112</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>00</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Check_LYW">
+   <property name="geometry">
+    <rect>
+     <x>401</x>
+     <y>233</y>
+     <width>201</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>右箱 药温 装置：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="IDC_STA_LYW">
+   <property name="geometry">
+    <rect>
+     <x>637</x>
+     <y>233</y>
+     <width>77</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:#c0c0c0;border:1px solid #808080;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_SENDCHECK">
+   <property name="geometry">
+    <rect>
+     <x>721</x>
+     <y>79</y>
+     <width>142</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>自   检(&amp;C)</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

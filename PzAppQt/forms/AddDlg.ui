@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AddDlg</class>
+ <widget class="QDialog" name="AddDlg">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>124</width><height>208</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>AddDlg</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>36</x><y>20</y><width>64</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>连(1)</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>36</x><y>52</y><width>78</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>火控台(2)</string></property>
+  </widget>
+  <widget class="QCheckBox" name="IDC_CHECK1">
+   <property name="geometry">
+    <rect><x>14</x><y>18</y><width>16</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>Check1</string></property>
+  </widget>
+  <widget class="QCheckBox" name="IDC_CHECK2">
+   <property name="geometry">
+    <rect><x>14</x><y>50</y><width>16</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>Check1</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_OK">
+   <property name="geometry">
+    <rect><x>18</x><y>134</y><width>86</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>确定（S）</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

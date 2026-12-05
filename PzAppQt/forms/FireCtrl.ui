@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FireCtrl</class>
+ <widget class="QDialog" name="FireCtrl">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>994</width><height>747</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>FireCtrl</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QFrame" name="IDC_DIALOG_AREA">
+   <property name="geometry">
+    <rect><x>5</x><y>114</y><width>957</width><height>495</height></rect>
+   </property>
+   <property name="frameShape"><enum>QFrame::Box</enum></property>
+   <property name="frameShadow"><enum>QFrame::Plain</enum></property>
+   <property name="styleSheet"><string notr="true">background-color:#ffffff;border:1px solid #a0a0a0;</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Fire_DZ">
+   <property name="geometry">
+    <rect><x>23</x><y>14</y><width>56</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>弹种：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Fire_DNum">
+   <property name="geometry">
+    <rect><x>240</x><y>14</y><width>56</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>弹数：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Fire_FS">
+   <property name="geometry">
+    <rect><x>443</x><y>14</y><width>93</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>发射方式：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>26</x><y>51</y><width>37</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>K1:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>154</x><y>51</y><width>37</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>K2:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>282</x><y>51</y><width>37</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>Φ:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>415</x><y>51</y><width>30</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>T:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_5">
+   <property name="geometry">
+    <rect><x>539</x><y>51</y><width>37</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>ΔT:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Fire_JS">
+   <property name="geometry">
+    <rect><x>702</x><y>12</y><width>56</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>计时:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Fire_State">
+   <property name="geometry">
+    <rect><x>26</x><y>91</y><width>215</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>当前状态:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_DQZT">
+   <property name="geometry">
+    <rect><x>170</x><y>91</y><width>266</width><height>19</height></rect>
+   </property>
+   <property name="text"><string></string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_ROCKETNUM">
+   <property name="geometry">
+    <rect><x>303</x><y>9</y><width>105</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_K1">
+   <property name="geometry">
+    <rect><x>65</x><y>44</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_K2">
+   <property name="geometry">
+    <rect><x>194</x><y>44</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_FAI">
+   <property name="geometry">
+    <rect><x>322</x><y>44</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_T">
+   <property name="geometry">
+    <rect><x>450</x><y>44</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_DET">
+   <property name="geometry">
+    <rect><x>583</x><y>44</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_TIMECOUNT">
+   <property name="geometry">
+    <rect><x>758</x><y>5</y><width>149</width><height>72</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_FIRETYPE">
+   <property name="geometry">
+    <rect><x>86</x><y>9</y><width>105</width><height>27</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_FIREMODE">
+   <property name="geometry">
+    <rect><x>541</x><y>9</y><width>105</width><height>27</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>784</x><y>82</y><width>159</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>退出发控信息(E)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTNSet">
+   <property name="geometry">
+    <rect><x>642</x><y>82</y><width>117</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>清空(&amp;D)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_ShowText">
+   <property name="geometry">
+    <rect><x>453</x><y>82</y><width>152</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>显示流程内容(&amp;L)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

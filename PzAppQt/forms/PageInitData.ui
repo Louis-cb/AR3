@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageInitData</class>
+ <widget class="QWidget" name="PageInitData">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>593</width><height>504</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PageInitData</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_Brc3InitData">
+   <property name="geometry">
+    <rect><x>26</x><y>9</y><width>432</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>报告开始诸元参数:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_UNITCODE">
+   <property name="geometry">
+    <rect><x>26</x><y>51</y><width>121</width><height>37</height></rect>
+   </property>
+   <property name="text"><string>作战单位编码：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_TargetBH">
+   <property name="geometry">
+    <rect><x>26</x><y>93</y><width>91</width><height>40</height></rect>
+   </property>
+   <property name="text"><string>目标编号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_BOMBTYPE">
+   <property name="geometry">
+    <rect><x>26</x><y>142</y><width>79</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>弹种：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_DanNum">
+   <property name="geometry">
+    <rect><x>26</x><y>189</y><width>91</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>弹数：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_SHOOTTYPE">
+   <property name="geometry">
+    <rect><x>26</x><y>233</y><width>98</width><height>40</height></rect>
+   </property>
+   <property name="text"><string>发射方式：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_SJSJ">
+   <property name="geometry">
+    <rect><x>26</x><y>278</y><width>117</width><height>40</height></rect>
+   </property>
+   <property name="text"><string>射击时机：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_BiaoChi">
+   <property name="geometry">
+    <rect><x>26</x><y>322</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>表尺：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_ZuoBiaoFW">
+   <property name="geometry">
+    <rect><x>301</x><y>324</y><width>112</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>坐标方位角：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_K1">
+   <property name="geometry">
+    <rect><x>26</x><y>364</y><width>119</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>泛函系数K1：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_K2">
+   <property name="geometry">
+    <rect><x>301</x><y>364</y><width>114</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>泛函系数K2：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Fai">
+   <property name="geometry">
+    <rect><x>26</x><y>401</y><width>131</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>泛函数计算值：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_KaiCT">
+   <property name="geometry">
+    <rect><x>301</x><y>406</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>开仓时间：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>411</x><y>278</y><width>19</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>490</x><y>278</y><width>19</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>224</x><y>98</y><width>348</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>[M000,M999]or[Y000,Y999]or[F000,F999]</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>229</x><y>191</y><width>58</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>[1,10]</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_UNITCODE">
+   <property name="geometry">
+    <rect><x>156</x><y>49</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_TARNUM">
+   <property name="geometry">
+    <rect><x>156</x><y>93</y><width>63</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_DANSHU">
+   <property name="geometry">
+    <rect><x>159</x><y>187</y><width>63</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_HOUR">
+   <property name="geometry">
+    <rect><x>364</x><y>278</y><width>40</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_MIN">
+   <property name="geometry">
+    <rect><x>441</x><y>278</y><width>40</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_SEC">
+   <property name="geometry">
+    <rect><x>516</x><y>278</y><width>44</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_BIAOCHI">
+   <property name="geometry">
+    <rect><x>166</x><y>320</y><width>77</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_FANGWEI">
+   <property name="geometry">
+    <rect><x>425</x><y>320</y><width>79</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_K1">
+   <property name="geometry">
+    <rect><x>166</x><y>359</y><width>56</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_K2">
+   <property name="geometry">
+    <rect><x>425</x><y>359</y><width>56</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_FAI">
+   <property name="geometry">
+    <rect><x>166</x><y>399</y><width>56</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_KAICANGTIME">
+   <property name="geometry">
+    <rect><x>425</x><y>401</y><width>56</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_TYPE">
+   <property name="geometry">
+    <rect><x>156</x><y>138</y><width>107</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_SHOOTTYPE">
+   <property name="geometry">
+    <rect><x>145</x><y>233</y><width>166</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_SJSJ">
+   <property name="geometry">
+    <rect><x>145</x><y>278</y><width>212</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SENDDATA">
+   <property name="geometry">
+    <rect><x>135</x><y>443</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送数据(S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_Btn_Exit">
+   <property name="geometry">
+    <rect><x>301</x><y>443</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

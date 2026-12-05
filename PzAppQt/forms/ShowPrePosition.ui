@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ShowPrePosition</class>
+ <widget class="QDialog" name="ShowPrePosition">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>730</width><height>430</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>ShowPrePosition</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QTableWidget" name="IDC_GRID_SHOWPREPOS">
+   <property name="geometry">
+    <rect><x>6</x><y>14</y><width>716</width><height>346</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>536</x><y>378</y><width>180</width><height>32</height></rect>
+   </property>
+   <property name="text"><string>退出(预选阵地)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

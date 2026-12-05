@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ShowZhygd</class>
+ <widget class="QDialog" name="ShowZhygd">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>696</width><height>332</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>ShowZhygd</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_ZDLX">
+   <property name="geometry">
+    <rect><x>18</x><y>14</y><width>92</width><height>36</height></rect>
+   </property>
+   <property name="text"><string>战斗类型：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_DanZ">
+   <property name="geometry">
+    <rect><x>18</x><y>54</y><width>92</width><height>38</height></rect>
+   </property>
+   <property name="text"><string>弹种：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_DYXE">
+   <property name="geometry">
+    <rect><x>304</x><y>54</y><width>92</width><height>42</height></rect>
+   </property>
+   <property name="text"><string>弹药限额：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_JZSX">
+   <property name="geometry">
+    <rect><x>18</x><y>96</y><width>112</width><height>36</height></rect>
+   </property>
+   <property name="text"><string>基准射向：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_LFXSJ">
+   <property name="geometry">
+    <rect><x>18</x><y>142</y><width>102</width><height>38</height></rect>
+   </property>
+   <property name="text"><string>左方向射界：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_RFXSJ">
+   <property name="geometry">
+    <rect><x>304</x><y>142</y><width>102</width><height>38</height></rect>
+   </property>
+   <property name="text"><string>右方向射界：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_MINJULI">
+   <property name="geometry">
+    <rect><x>18</x><y>188</y><width>102</width><height>38</height></rect>
+   </property>
+   <property name="text"><string>最小射距离：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_MAXJULI">
+   <property name="geometry">
+    <rect><x>304</x><y>188</y><width>102</width><height>40</height></rect>
+   </property>
+   <property name="text"><string>最大射距离：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_COOR">
+   <property name="geometry">
+    <rect><x>18</x><y>230</y><width>104</width><height>20</height></rect>
+   </property>
+   <property name="text"><string>使用坐标系：</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_JZSX">
+   <property name="geometry">
+    <rect><x>136</x><y>94</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_LFXSJ">
+   <property name="geometry">
+    <rect><x>136</x><y>140</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_RFXSJ">
+   <property name="geometry">
+    <rect><x>420</x><y>140</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_MINJULI">
+   <property name="geometry">
+    <rect><x>136</x><y>186</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_MAXJULI">
+   <property name="geometry">
+    <rect><x>420</x><y>186</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_DANZHONG">
+   <property name="geometry">
+    <rect><x>136</x><y>52</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_ZDLX">
+   <property name="geometry">
+    <rect><x>136</x><y>12</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_COOR">
+   <property name="geometry">
+    <rect><x>136</x><y>228</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_DYXE">
+   <property name="geometry">
+    <rect><x>420</x><y>52</y><width>124</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>506</x><y>270</y><width>158</width><height>32</height></rect>
+   </property>
+   <property name="text"><string>退出(E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

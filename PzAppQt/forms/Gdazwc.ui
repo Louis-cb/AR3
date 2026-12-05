@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Gdazwc</class>
+ <widget class="QDialog" name="Gdazwc">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>443</width><height>380</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gdazwc</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_LCXS">
+   <property name="geometry">
+    <rect><x>49</x><y>40</y><width>121</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>里程系数:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_AZWC_A">
+   <property name="geometry">
+    <rect><x>49</x><y>86</y><width>121</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>安装误差A:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_AZWC_B">
+   <property name="geometry">
+    <rect><x>49</x><y>133</y><width>121</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>安装误差B:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_AZWC_C">
+   <property name="geometry">
+    <rect><x>49</x><y>180</y><width>121</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>安装误差C:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_AZWC_D">
+   <property name="geometry">
+    <rect><x>49</x><y>226</y><width>121</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>安装误差D:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_AZWC_E">
+   <property name="geometry">
+    <rect><x>49</x><y>273</y><width>121</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>安装误差E:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>306</x><y>91</y><width>49</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>mil</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>306</x><y>138</y><width>49</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>mil</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>306</x><y>184</y><width>49</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>mil</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>306</x><y>231</y><width>49</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>mil</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_5">
+   <property name="geometry">
+    <rect><x>306</x><y>278</y><width>49</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>mil</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_LCXS">
+   <property name="geometry">
+    <rect><x>194</x><y>40</y><width>93</width><height>33</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_AZWCA">
+   <property name="geometry">
+    <rect><x>194</x><y>86</y><width>93</width><height>33</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_AZWCB">
+   <property name="geometry">
+    <rect><x>194</x><y>133</y><width>93</width><height>33</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_AZWCC">
+   <property name="geometry">
+    <rect><x>194</x><y>180</y><width>93</width><height>33</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_AZWCD">
+   <property name="geometry">
+    <rect><x>194</x><y>226</y><width>93</width><height>33</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_AZWCE">
+   <property name="geometry">
+    <rect><x>194</x><y>273</y><width>93</width><height>33</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDCANCEL">
+   <property name="geometry">
+    <rect><x>292</x><y>331</y><width>117</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_SENDAZWC">
+   <property name="geometry">
+    <rect><x>156</x><y>331</y><width>117</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Send(&amp;S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_SAVEAZWC">
+   <property name="geometry">
+    <rect><x>21</x><y>331</y><width>117</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Save(&amp;V)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

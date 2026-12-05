@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AR3Map</class>
+ <widget class="QDialog" name="AR3Map">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>685</width><height>482</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>AR3Map</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>10</pointsize>
+   </font>
+  </property>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

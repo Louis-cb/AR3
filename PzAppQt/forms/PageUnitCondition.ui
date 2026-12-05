@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageUnitCondition</class>
+ <widget class="QWidget" name="PageUnitCondition">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>621</width><height>448</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PageUnitCondition</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_FenDui">
+   <property name="geometry">
+    <rect><x>19</x><y>7</y><width>247</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>报告分队状况：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_UNITCODE">
+   <property name="geometry">
+    <rect><x>21</x><y>49</y><width>161</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>作战单位编码：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_EQUIPCONDITION">
+   <property name="geometry">
+    <rect><x>21</x><y>89</y><width>166</width><height>47</height></rect>
+   </property>
+   <property name="text"><string>装备状况：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_POSTYPE">
+   <property name="geometry">
+    <rect><x>21</x><y>140</y><width>147</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>阵地类型：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_POSBH">
+   <property name="geometry">
+    <rect><x>21</x><y>180</y><width>247</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>阵地编号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_PosZuoBiao">
+   <property name="geometry">
+    <rect><x>21</x><y>226</y><width>142</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>阵地坐标：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>182</x><y>226</y><width>19</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>X</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>301</x><y>226</y><width>19</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>Y</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>425</x><y>226</y><width>19</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>H</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_BOMBTYPE">
+   <property name="geometry">
+    <rect><x>21</x><y>264</y><width>149</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>弹种：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_DanNum">
+   <property name="geometry">
+    <rect><x>21</x><y>303</y><width>159</width><height>44</height></rect>
+   </property>
+   <property name="text"><string>弹数：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_RenShu">
+   <property name="geometry">
+    <rect><x>21</x><y>350</y><width>163</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>人数：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_OILNUM">
+   <property name="geometry">
+    <rect><x>21</x><y>387</y><width>98</width><height>21</height></rect>
+   </property>
+   <property name="text"><string>现存油料：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>385</x><y>182</y><width>68</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>[00,99]</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_UNITCODE">
+   <property name="geometry">
+    <rect><x>226</x><y>44</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_POSNUM">
+   <property name="geometry">
+    <rect><x>268</x><y>177</y><width>105</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_X">
+   <property name="geometry">
+    <rect><x>201</x><y>222</y><width>96</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_Y">
+   <property name="geometry">
+    <rect><x>327</x><y>222</y><width>93</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_H">
+   <property name="geometry">
+    <rect><x>448</x><y>222</y><width>65</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_DANSHU">
+   <property name="geometry">
+    <rect><x>198</x><y>299</y><width>63</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_RENSHU">
+   <property name="geometry">
+    <rect><x>196</x><y>345</y><width>63</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_OILNUM">
+   <property name="geometry">
+    <rect><x>299</x><y>383</y><width>63</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_EQUIPCONDITION">
+   <property name="geometry">
+    <rect><x>196</x><y>84</y><width>278</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_POSTYPE">
+   <property name="geometry">
+    <rect><x>196</x><y>135</y><width>191</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_POSNO2">
+   <property name="geometry">
+    <rect><x>196</x><y>259</y><width>82</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_POSNO3">
+   <property name="geometry">
+    <rect><x>196</x><y>383</y><width>98</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SENDDATA">
+   <property name="geometry">
+    <rect><x>429</x><y>331</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送数据(S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_Btn_Exit">
+   <property name="geometry">
+    <rect><x>429</x><y>385</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

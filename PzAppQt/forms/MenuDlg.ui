@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MenuDlg</class>
+ <widget class="QWidget" name="MenuDlg">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1016</width><height>89</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>MenuDlg</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>13</pointsize>
+   </font>
+  </property>
+  <widget class="QGroupBox" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>672</x><y>2</y><width>178</width><height>65</height></rect>
+   </property>
+   <property name="title"><string></string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Lian">
+   <property name="geometry">
+    <rect><x>763</x><y>28</y><width>28</width><height>17</height></rect>
+   </property>
+   <property name="text"><string>连</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Pao">
+   <property name="geometry">
+    <rect><x>821</x><y>28</y><width>28</width><height>17</height></rect>
+   </property>
+   <property name="text"><string>炮</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Ying">
+   <property name="geometry">
+    <rect><x>704</x><y>28</y><width>28</width><height>17</height></rect>
+   </property>
+   <property name="text"><string>营</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_LIAN">
+   <property name="geometry">
+    <rect><x>734</x><y>20</y><width>24</width><height>26</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_PAO">
+   <property name="geometry">
+    <rect><x>793</x><y>20</y><width>24</width><height>26</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_YING">
+   <property name="geometry">
+    <rect><x>678</x><y>20</y><width>24</width><height>26</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_INITSETTING">
+   <property name="geometry">
+    <rect><x>559</x><y>9</y><width>113</width><height>58</height></rect>
+   </property>
+   <property name="text"><string>初始设定(F7)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_FIRECTRL">
+   <property name="geometry">
+    <rect><x>446</x><y>9</y><width>113</width><height>58</height></rect>
+   </property>
+   <property name="text"><string>发控信息(F6)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_GUNINFO">
+   <property name="geometry">
+    <rect><x>2</x><y>9</y><width>110</width><height>58</height></rect>
+   </property>
+   <property name="text"><string>火炮信息(F2) </string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_NAVIGATION">
+   <property name="geometry">
+    <rect><x>113</x><y>9</y><width>104</width><height>58</height></rect>
+   </property>
+   <property name="text"><string>导航(F3)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_MSGCTRL">
+   <property name="geometry">
+    <rect><x>332</x><y>9</y><width>115</width><height>58</height></rect>
+   </property>
+   <property name="text"><string>报文处理(F5)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_DDJS">
+   <property name="geometry">
+    <rect><x>217</x><y>9</y><width>115</width><height>58</height></rect>
+   </property>
+   <property name="text"><string>弹道解算(F4)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_TIMESHOW">
+   <property name="geometry">
+    <rect><x>851</x><y>9</y><width>91</width><height>58</height></rect>
+   </property>
+   <property name="text"><string></string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON1">
+   <property name="geometry">
+    <rect><x>942</x><y>20</y><width>46</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>Exit</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

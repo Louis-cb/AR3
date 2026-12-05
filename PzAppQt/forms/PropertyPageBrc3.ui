@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PropertyPageBrc3</class>
+ <widget class="QDialog" name="PropertyPageBrc3">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1185</width><height>618</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PropertyPageBrc3</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QTableWidget" name="IDC_GRID_BRC3">
+   <property name="geometry">
+    <rect><x>7</x><y>9</y><width>1164</width><height>593</height></rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

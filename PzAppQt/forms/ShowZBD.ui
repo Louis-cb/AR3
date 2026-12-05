@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ShowZBD</class>
+ <widget class="QDialog" name="ShowZBD">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>954</width><height>600</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>ShowZBD</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QTableWidget" name="IDC_GRID_ZBD">
+   <property name="geometry">
+    <rect><x>4</x><y>4</y><width>944</width><height>544</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>752</x><y>562</y><width>94</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>退出</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

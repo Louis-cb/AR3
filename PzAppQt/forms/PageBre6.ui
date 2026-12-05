@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageBre6</class>
+ <widget class="QWidget" name="PageBre6">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1016</width><height>540</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PageBre6</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QTableWidget" name="IDC_GRID_BRE6">
+   <property name="geometry">
+    <rect><x>6</x><y>6</y><width>1002</width><height>524</height></rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

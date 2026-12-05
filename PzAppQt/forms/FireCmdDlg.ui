@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FireCmdDlg</class>
+ <widget class="QDialog" name="FireCmdDlg">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>581</width><height>462</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>FireCmdDlg</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>11</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>13</x><y>60</y><width>101</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>打击目标个数：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>13</x><y>18</y><width>101</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>发射阵地编号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>13</x><y>99</y><width>101</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>打击目标编号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>13</x><y>138</y><width>101</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>打击目标弹数：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_5">
+   <property name="geometry">
+    <rect><x>13</x><y>180</y><width>101</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>发射方式：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_6">
+   <property name="geometry">
+    <rect><x>13</x><y>216</y><width>101</width><height>24</height></rect>
+   </property>
+   <property name="text"><string>射击时间：</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_TARNUM">
+   <property name="geometry">
+    <rect><x>132</x><y>59</y><width>92</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_BOMBNUM">
+   <property name="geometry">
+    <rect><x>132</x><y>136</y><width>92</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_FIREPOSNUM">
+   <property name="geometry">
+    <rect><x>132</x><y>15</y><width>92</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_TARNO">
+   <property name="geometry">
+    <rect><x>132</x><y>95</y><width>92</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_FIRETYPE">
+   <property name="geometry">
+    <rect><x>132</x><y>178</y><width>92</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QDateTimeEdit" name="IDC_DATETIME_DATE">
+   <property name="geometry">
+    <rect><x>132</x><y>216</y><width>104</width><height>22</height></rect>
+   </property>
+   <property name="displayFormat"><string>yyyy-MM-dd HH:mm:ss</string></property>
+  </widget>
+  <widget class="QDateTimeEdit" name="IDC_DATETIME_TIME">
+   <property name="geometry">
+    <rect><x>249</x><y>216</y><width>106</width><height>22</height></rect>
+   </property>
+   <property name="displayFormat"><string>yyyy-MM-dd HH:mm:ss</string></property>
+  </widget>
+  <widget class="QListWidget" name="IDC_LIST_SHOWTAR">
+   <property name="geometry">
+    <rect><x>236</x><y>15</y><width>328</width><height>185</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SENDFIRE">
+   <property name="geometry">
+    <rect><x>429</x><y>330</y><width>106</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>发送任务口令</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>290</x><y>330</y><width>125</width><height>35</height></rect>
+   </property>
+   <property name="text"><string>退出（任务口令）</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

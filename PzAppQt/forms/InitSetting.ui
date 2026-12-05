@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>InitSetting</class>
+ <widget class="QDialog" name="InitSetting">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>975</width><height>698</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>InitSetting</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QGroupBox" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>19</x><y>5</y><width>341</width><height>303</height></rect>
+   </property>
+   <property name="title"><string></string></property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>392</x><y>5</y><width>539</width><height>602</height></rect>
+   </property>
+   <property name="title"><string></string></property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_DaoH_From">
+   <property name="geometry">
+    <rect><x>19</x><y>322</y><width>341</width><height>112</height></rect>
+   </property>
+   <property name="title"><string>导航数据源自:</string></property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_GDInfo">
+   <property name="geometry">
+    <rect><x>406</x><y>175</y><width>509</width><height>170</height></rect>
+   </property>
+   <property name="title"><string>惯导信息：</string></property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_GNSSInfo">
+   <property name="geometry">
+    <rect><x>406</x><y>345</y><width>264</width><height>210</height></rect>
+   </property>
+   <property name="title"><string>GNSS信息</string></property>
+  </widget>
+  <widget class="QGroupBox" name="IDC_STATIC_ZhiDaoMode">
+   <property name="geometry">
+    <rect><x>19</x><y>448</y><width>341</width><height>100</height></rect>
+   </property>
+   <property name="title"><string>FD140制导方式:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_YingHao">
+   <property name="geometry">
+    <rect><x>54</x><y>33</y><width>105</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>营号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_LianHao">
+   <property name="geometry">
+    <rect><x>54</x><y>84</y><width>105</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>连号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_PaoHao">
+   <property name="geometry">
+    <rect><x>54</x><y>135</y><width>105</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>炮号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_TongXin">
+   <property name="geometry">
+    <rect><x>54</x><y>187</y><width>131</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>通信方式：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_InitDate_From">
+   <property name="geometry">
+    <rect><x>399</x><y>47</y><width>131</width><height>28</height></rect>
+   </property>
+   <property name="text"><string>初始坐标来源：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>583</x><y>28</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>X：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>583</x><y>68</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>Y：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_5">
+   <property name="geometry">
+    <rect><x>583</x><y>103</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>H：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_6">
+   <property name="geometry">
+    <rect><x>411</x><y>203</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>X：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_7">
+   <property name="geometry">
+    <rect><x>579</x><y>203</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>Y：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_8">
+   <property name="geometry">
+    <rect><x>765</x><y>203</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>H：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Orientation_Angle">
+   <property name="geometry">
+    <rect><x>726</x><y>236</y><width>75</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>航向角：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Direction_Angle">
+   <property name="geometry">
+    <rect><x>420</x><y>313</y><width>110</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>定向角：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Vertical_Angle">
+   <property name="geometry">
+    <rect><x>420</x><y>278</y><width>77</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>纵倾角：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Horizontal_Angle">
+   <property name="geometry">
+    <rect><x>688</x><y>278</y><width>77</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>横倾角：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Mileage">
+   <property name="geometry">
+    <rect><x>688</x><y>313</y><width>77</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>里  程：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_9">
+   <property name="geometry">
+    <rect><x>492</x><y>366</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>X：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_10">
+   <property name="geometry">
+    <rect><x>492</x><y>406</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>Y：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_11">
+   <property name="geometry">
+    <rect><x>492</x><y>446</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>H：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Latitude">
+   <property name="geometry">
+    <rect><x>446</x><y>488</y><width>86</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>纬度：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Longitude">
+   <property name="geometry">
+    <rect><x>446</x><y>525</y><width>82</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>经度：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Coefficient_Mileage">
+   <property name="geometry">
+    <rect><x>698</x><y>364</y><width>107</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>里程系数：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Install_ErrorA">
+   <property name="geometry">
+    <rect><x>698</x><y>404</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>安装误差A：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Install_ErrorB">
+   <property name="geometry">
+    <rect><x>698</x><y>443</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>安装误差B：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Install_ErrorC">
+   <property name="geometry">
+    <rect><x>698</x><y>483</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>安装误差C：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Install_ErrorD">
+   <property name="geometry">
+    <rect><x>698</x><y>523</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>安装误差D：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Install_ErrorE">
+   <property name="geometry">
+    <rect><x>698</x><y>562</y><width>98</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>安装误差E：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_12">
+   <property name="geometry">
+    <rect><x>411</x><y>240</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>B：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_13">
+   <property name="geometry">
+    <rect><x>579</x><y>238</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>L：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_14">
+   <property name="geometry">
+    <rect><x>287</x><y>33</y><width>49</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>[1,2]</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_15">
+   <property name="geometry">
+    <rect><x>287</x><y>84</y><width>49</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>[1,3]</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_16">
+   <property name="geometry">
+    <rect><x>289</x><y>135</y><width>49</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>[1,6]</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_YINGHAO">
+   <property name="geometry">
+    <rect><x>189</x><y>28</y><width>91</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_LIANHAO">
+   <property name="geometry">
+    <rect><x>189</x><y>79</y><width>91</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_PAOHAO">
+   <property name="geometry">
+    <rect><x>189</x><y>131</y><width>91</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_NAVI_X">
+   <property name="geometry">
+    <rect><x>625</x><y>26</y><width>126</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_NAVI_Y">
+   <property name="geometry">
+    <rect><x>625</x><y>63</y><width>126</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_NAVI_H">
+   <property name="geometry">
+    <rect><x>625</x><y>100</y><width>126</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GuanDaoX">
+   <property name="geometry">
+    <rect><x>450</x><y>198</y><width>98</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GuanDaoY">
+   <property name="geometry">
+    <rect><x>616</x><y>198</y><width>98</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GuanDaoH">
+   <property name="geometry">
+    <rect><x>810</x><y>198</y><width>98</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_HangXiangJiao">
+   <property name="geometry">
+    <rect><x>810</x><y>233</y><width>98</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_DingXiangJiao">
+   <property name="geometry">
+    <rect><x>532</x><y>310</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_ZONGQING">
+   <property name="geometry">
+    <rect><x>532</x><y>275</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_HENGQING">
+   <property name="geometry">
+    <rect><x>782</x><y>271</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_LC">
+   <property name="geometry">
+    <rect><x>782</x><y>308</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GNSSX">
+   <property name="geometry">
+    <rect><x>537</x><y>364</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GNSSY">
+   <property name="geometry">
+    <rect><x>537</x><y>404</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GNSSH">
+   <property name="geometry">
+    <rect><x>537</x><y>443</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GNSSWeiDu">
+   <property name="geometry">
+    <rect><x>537</x><y>483</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GNSSJingDu">
+   <property name="geometry">
+    <rect><x>537</x><y>523</y><width>114</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_LICHENGXISHU">
+   <property name="geometry">
+    <rect><x>810</x><y>359</y><width>107</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_ANZHUANGWUCHAA">
+   <property name="geometry">
+    <rect><x>810</x><y>399</y><width>107</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_ANZHUANGWUCHAB">
+   <property name="geometry">
+    <rect><x>810</x><y>439</y><width>107</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_ANZHUANGWUCHAC">
+   <property name="geometry">
+    <rect><x>810</x><y>478</y><width>107</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_ANZHUANGWUCHAD">
+   <property name="geometry">
+    <rect><x>810</x><y>518</y><width>107</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_ANZHUANGWUCHAE">
+   <property name="geometry">
+    <rect><x>810</x><y>558</y><width>107</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GuanDaoB">
+   <property name="geometry">
+    <rect><x>450</x><y>233</y><width>98</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_GuanDaoL">
+   <property name="geometry">
+    <rect><x>616</x><y>233</y><width>98</width><height>28</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_TXFS">
+   <property name="geometry">
+    <rect><x>189</x><y>182</y><width>138</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_CHECKTYPE">
+   <property name="geometry">
+    <rect><x>399</x><y>77</y><width>156</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="IDC_GNSS_RADIO">
+   <property name="geometry">
+    <rect><x>79</x><y>355</y><width>75</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>GNSS</string></property>
+  </widget>
+  <widget class="QRadioButton" name="IDC_NAVI_RADIO">
+   <property name="geometry">
+    <rect><x>79</x><y>397</y><width>89</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>惯导</string></property>
+  </widget>
+  <widget class="QRadioButton" name="IDC_RADIO_ZHDH">
+   <property name="geometry">
+    <rect><x>79</x><y>478</y><width>180</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>组合导航</string></property>
+  </widget>
+  <widget class="QRadioButton" name="IDC_RADIO_CGDDH">
+   <property name="geometry">
+    <rect><x>79</x><y>518</y><width>126</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>纯惯导导航</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SAVEINFO">
+   <property name="geometry">
+    <rect><x>163</x><y>224</y><width>163</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>保存设置(&amp;I)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_TANXINGXIUZHENG">
+   <property name="geometry">
+    <rect><x>163</x><y>268</y><width>163</width><height>33</height></rect>
+   </property>
+   <property name="enabled"><bool>false</bool></property>
+   <property name="text"><string>弹性变形修正(&amp;X)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_DingWei">
+   <property name="geometry">
+    <rect><x>777</x><y>30</y><width>147</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>阵地定位(&amp;D)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_GUANDAOCHECK">
+   <property name="geometry">
+    <rect><x>777</x><y>86</y><width>147</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>惯导自检(&amp;C)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_STARTGD">
+   <property name="geometry">
+    <rect><x>401</x><y>138</y><width>159</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送校正坐标(&amp;S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_GDFINDNORTH">
+   <property name="geometry">
+    <rect><x>581</x><y>138</y><width>159</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>惯导寻北(&amp;F)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_GETNAV">
+   <property name="geometry">
+    <rect><x>758</x><y>138</y><width>163</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>取导航信息(&amp;G)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BtnBeginDH">
+   <property name="geometry">
+    <rect><x>205</x><y>345</y><width>140</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>开始导航(&amp;B)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_ENDNAV">
+   <property name="geometry">
+    <rect><x>205</x><y>392</y><width>140</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>结束导航(&amp;J)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_GETWC">
+   <property name="geometry">
+    <rect><x>399</x><y>567</y><width>142</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>取回安装误差(&amp;W)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_SENDWC">
+   <property name="geometry">
+    <rect><x>548</x><y>567</y><width>138</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送安装误差(&amp;T)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_CLOSE">
+   <property name="geometry">
+    <rect><x>196</x><y>558</y><width>163</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>退出初始设定(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

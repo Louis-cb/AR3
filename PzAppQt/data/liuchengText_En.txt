@@ -1,0 +1,38 @@
+FD220¡¢FD280Fire Flow£º
+1£ºRocket Power On
+2£ºComputer in rocket Self_Test
+3£ºEquipment in rocket Self_Test
+4£ºSetting Time file of ballistic
+5£ºSetting Theta file of ballistic
+6£ºSetting Coordinates Parameter file of ballistic
+7£ºSetting Public Ephemeris
+8£ºSetting Single Ephemeris
+9£ºSend Preparative order of Aligment
+10£ºResult of Aligment
+11£ºPress Button of Fire
+12£ºStart up Navigation
+13£ºAct thermal battery
+14£ºSend preparative order of shoot
+15£ºFire
+16£ºResult of fire
+17£ºNULL
+
+FD140 Fire Flow£º
+0£ºPower_1 On
+1£ºCommunication Self_Test
+2£ºPower_2 On
+3£ºEquipment in rocket Self_Test
+4£ºSetting parameter of INS
+5£ºResult of Equipment Self_Test
+6£ºAdjust flat roof
+7£ºResult of adjustting flat roof
+8£ºSend Order of Aligment
+9£ºSetting parameter file of ballistic
+10£ºSetting Ephemeris of GNSS
+11£ºResult of Aligment
+12£ºPress Button of Fire and Start up Navigation
+13£ºState of Navigation
+14£ºAct thermal battery
+15£ºTest the result of thermal battery when the power off
+16£ºFire
+17£ºResult of fire

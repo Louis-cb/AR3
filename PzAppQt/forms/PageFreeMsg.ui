@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageFreeMsg</class>
+ <widget class="QWidget" name="PageFreeMsg">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>513</width><height>394</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PageFreeMsg</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_FreeMsg">
+   <property name="geometry">
+    <rect><x>19</x><y>47</y><width>149</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>请输入自由报文：</string></property>
+  </widget>
+  <widget class="QPlainTextEdit" name="IDC_EDIT_FREEMSGINPUT">
+   <property name="geometry">
+    <rect><x>19</x><y>84</y><width>390</width><height>168</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SENDDATA">
+   <property name="geometry">
+    <rect><x>135</x><y>329</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送数据(&amp;S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_Btn_Exit">
+   <property name="geometry">
+    <rect><x>306</x><y>329</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

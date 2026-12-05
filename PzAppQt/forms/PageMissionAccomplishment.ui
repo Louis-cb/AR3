@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageMissionAccomplishment</class>
+ <widget class="QWidget" name="PageMissionAccomplishment">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>509</width><height>387</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PageMissionAccomplishment</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_Mission">
+   <property name="geometry">
+    <rect><x>26</x><y>26</y><width>376</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>报告任务完成情况：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_UNITCODE">
+   <property name="geometry">
+    <rect><x>26</x><y>70</y><width>135</width><height>37</height></rect>
+   </property>
+   <property name="text"><string>作战单位编码：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_TargetBH">
+   <property name="geometry">
+    <rect><x>26</x><y>110</y><width>121</width><height>49</height></rect>
+   </property>
+   <property name="text"><string>目标编号：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Complish">
+   <property name="geometry">
+    <rect><x>26</x><y>166</y><width>138</width><height>49</height></rect>
+   </property>
+   <property name="text"><string>完成情况：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_ComplishTime">
+   <property name="geometry">
+    <rect><x>26</x><y>217</y><width>124</width><height>68</height></rect>
+   </property>
+   <property name="text"><string>完成时间：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_year">
+   <property name="geometry">
+    <rect><x>217</x><y>217</y><width>35</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>年</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Month">
+   <property name="geometry">
+    <rect><x>303</x><y>217</y><width>54</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>月</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Day">
+   <property name="geometry">
+    <rect><x>401</x><y>217</y><width>35</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>日</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Hour">
+   <property name="geometry">
+    <rect><x>194</x><y>259</y><width>35</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>时</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Min">
+   <property name="geometry">
+    <rect><x>303</x><y>259</y><width>35</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>分</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_Sec">
+   <property name="geometry">
+    <rect><x>399</x><y>259</y><width>35</width><height>26</height></rect>
+   </property>
+   <property name="text"><string>秒</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_DYXH">
+   <property name="geometry">
+    <rect><x>26</x><y>296</y><width>124</width><height>56</height></rect>
+   </property>
+   <property name="text"><string>弹药消耗：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>152</x><y>140</y><width>348</width><height>19</height></rect>
+   </property>
+   <property name="text"><string>[M000,M999]or[Y000,Y999]or[F000,F999]</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_UNICODE">
+   <property name="geometry">
+    <rect><x>161</x><y>70</y><width>63</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_MUBIAO">
+   <property name="geometry">
+    <rect><x>161</x><y>107</y><width>68</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_YEAR">
+   <property name="geometry">
+    <rect><x>154</x><y>217</y><width>61</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_MONTH">
+   <property name="geometry">
+    <rect><x>264</x><y>217</y><width>33</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_DAY">
+   <property name="geometry">
+    <rect><x>359</x><y>217</y><width>35</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_HOUR">
+   <property name="geometry">
+    <rect><x>156</x><y>257</y><width>33</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_MIN">
+   <property name="geometry">
+    <rect><x>264</x><y>257</y><width>33</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_SEC">
+   <property name="geometry">
+    <rect><x>362</x><y>257</y><width>33</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_DYXH">
+   <property name="geometry">
+    <rect><x>156</x><y>294</y><width>93</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="IDC_COMBO_WCQK">
+   <property name="geometry">
+    <rect><x>163</x><y>166</y><width>250</width><height>27</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SENDDATA">
+   <property name="geometry">
+    <rect><x>338</x><y>294</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送数据(S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_Btn_Exit">
+   <property name="geometry">
+    <rect><x>338</x><y>343</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

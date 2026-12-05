@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TanXingBianXing</class>
+ <widget class="QDialog" name="TanXingBianXing">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>590</width><height>380</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>TanXingBianXing</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>10</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC">
+   <property name="geometry">
+    <rect><x>250</x><y>22</y><width>68</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>35°</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_num">
+   <property name="geometry">
+    <rect><x>25</x><y>22</y><width>45</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>Number</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_2">
+   <property name="geometry">
+    <rect><x>100</x><y>22</y><width>68</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>15°</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_3">
+   <property name="geometry">
+    <rect><x>175</x><y>22</y><width>68</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>25°</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_4">
+   <property name="geometry">
+    <rect><x>325</x><y>22</y><width>68</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>45°</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_5">
+   <property name="geometry">
+    <rect><x>400</x><y>22</y><width>68</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>55°</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_6">
+   <property name="geometry">
+    <rect><x>25</x><y>52</y><width>42</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>1</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_7">
+   <property name="geometry">
+    <rect><x>25</x><y>80</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>2</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_8">
+   <property name="geometry">
+    <rect><x>25</x><y>108</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>3</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_9">
+   <property name="geometry">
+    <rect><x>25</x><y>165</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>5</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_10">
+   <property name="geometry">
+    <rect><x>25</x><y>222</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>7</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_11">
+   <property name="geometry">
+    <rect><x>25</x><y>137</y><width>40</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>4</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_12">
+   <property name="geometry">
+    <rect><x>25</x><y>193</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>6</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_13">
+   <property name="geometry">
+    <rect><x>25</x><y>278</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>9</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_14">
+   <property name="geometry">
+    <rect><x>25</x><y>250</y><width>37</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>8</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_15">
+   <property name="geometry">
+    <rect><x>25</x><y>307</y><width>33</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>10</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_16">
+   <property name="geometry">
+    <rect><x>480</x><y>22</y><width>68</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>65°</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_115">
+   <property name="geometry">
+    <rect><x>80</x><y>48</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_125">
+   <property name="geometry">
+    <rect><x>160</x><y>48</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_135">
+   <property name="geometry">
+    <rect><x>240</x><y>48</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_145">
+   <property name="geometry">
+    <rect><x>320</x><y>48</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_155">
+   <property name="geometry">
+    <rect><x>400</x><y>48</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_165">
+   <property name="geometry">
+    <rect><x>480</x><y>48</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_215">
+   <property name="geometry">
+    <rect><x>80</x><y>77</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_225">
+   <property name="geometry">
+    <rect><x>160</x><y>77</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_235">
+   <property name="geometry">
+    <rect><x>240</x><y>77</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_245">
+   <property name="geometry">
+    <rect><x>320</x><y>77</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_255">
+   <property name="geometry">
+    <rect><x>400</x><y>77</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_265">
+   <property name="geometry">
+    <rect><x>480</x><y>77</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_315">
+   <property name="geometry">
+    <rect><x>80</x><y>105</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_325">
+   <property name="geometry">
+    <rect><x>160</x><y>105</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_335">
+   <property name="geometry">
+    <rect><x>240</x><y>105</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_345">
+   <property name="geometry">
+    <rect><x>320</x><y>105</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_355">
+   <property name="geometry">
+    <rect><x>400</x><y>105</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_365">
+   <property name="geometry">
+    <rect><x>480</x><y>105</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_415">
+   <property name="geometry">
+    <rect><x>80</x><y>133</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_425">
+   <property name="geometry">
+    <rect><x>160</x><y>133</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_435">
+   <property name="geometry">
+    <rect><x>240</x><y>133</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_445">
+   <property name="geometry">
+    <rect><x>320</x><y>133</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_455">
+   <property name="geometry">
+    <rect><x>400</x><y>133</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_465">
+   <property name="geometry">
+    <rect><x>480</x><y>133</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_515">
+   <property name="geometry">
+    <rect><x>80</x><y>162</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_525">
+   <property name="geometry">
+    <rect><x>160</x><y>162</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_535">
+   <property name="geometry">
+    <rect><x>240</x><y>162</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_545">
+   <property name="geometry">
+    <rect><x>320</x><y>162</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_555">
+   <property name="geometry">
+    <rect><x>400</x><y>162</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_565">
+   <property name="geometry">
+    <rect><x>480</x><y>162</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_615">
+   <property name="geometry">
+    <rect><x>80</x><y>190</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_625">
+   <property name="geometry">
+    <rect><x>160</x><y>190</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_635">
+   <property name="geometry">
+    <rect><x>240</x><y>190</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_645">
+   <property name="geometry">
+    <rect><x>320</x><y>190</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_655">
+   <property name="geometry">
+    <rect><x>400</x><y>190</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_665">
+   <property name="geometry">
+    <rect><x>480</x><y>190</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_715">
+   <property name="geometry">
+    <rect><x>80</x><y>218</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_725">
+   <property name="geometry">
+    <rect><x>160</x><y>218</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_735">
+   <property name="geometry">
+    <rect><x>240</x><y>218</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_745">
+   <property name="geometry">
+    <rect><x>320</x><y>218</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_755">
+   <property name="geometry">
+    <rect><x>400</x><y>218</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_765">
+   <property name="geometry">
+    <rect><x>480</x><y>218</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_815">
+   <property name="geometry">
+    <rect><x>80</x><y>247</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_825">
+   <property name="geometry">
+    <rect><x>160</x><y>247</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_835">
+   <property name="geometry">
+    <rect><x>240</x><y>247</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_845">
+   <property name="geometry">
+    <rect><x>320</x><y>247</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_855">
+   <property name="geometry">
+    <rect><x>400</x><y>247</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_865">
+   <property name="geometry">
+    <rect><x>480</x><y>247</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_915">
+   <property name="geometry">
+    <rect><x>80</x><y>275</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_925">
+   <property name="geometry">
+    <rect><x>160</x><y>275</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_935">
+   <property name="geometry">
+    <rect><x>240</x><y>275</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_945">
+   <property name="geometry">
+    <rect><x>320</x><y>275</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_955">
+   <property name="geometry">
+    <rect><x>400</x><y>275</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_965">
+   <property name="geometry">
+    <rect><x>480</x><y>275</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_1015">
+   <property name="geometry">
+    <rect><x>80</x><y>303</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_1025">
+   <property name="geometry">
+    <rect><x>160</x><y>303</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_1035">
+   <property name="geometry">
+    <rect><x>240</x><y>303</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_1045">
+   <property name="geometry">
+    <rect><x>320</x><y>303</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_1055">
+   <property name="geometry">
+    <rect><x>400</x><y>303</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_1065">
+   <property name="geometry">
+    <rect><x>480</x><y>303</y><width>67</width><height>23</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_SAVETXBX">
+   <property name="geometry">
+    <rect><x>340</x><y>345</y><width>83</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>Save(&amp;S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BUTTON_ClOSE">
+   <property name="geometry">
+    <rect><x>458</x><y>345</y><width>83</width><height>23</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

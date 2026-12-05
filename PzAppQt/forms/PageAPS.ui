@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PageAPS</class>
+ <widget class="QWidget" name="PageAPS">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>485</width><height>343</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>PageAPS</string>
+  </property>
+  <property name="font">
+   <font>
+    <family>宋体</family>
+    <pointsize>14</pointsize>
+   </font>
+  </property>
+  <widget class="QLabel" name="IDC_STATIC_APS">
+   <property name="geometry">
+    <rect><x>30</x><y>26</y><width>168</width><height>54</height></rect>
+   </property>
+   <property name="text"><string>报告瞄准点分划:</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_UNITCODE">
+   <property name="geometry">
+    <rect><x>33</x><y>89</y><width>135</width><height>65</height></rect>
+   </property>
+   <property name="text"><string>作战单位编码：</string></property>
+  </widget>
+  <widget class="QLabel" name="IDC_STATIC_FH">
+   <property name="geometry">
+    <rect><x>33</x><y>156</y><width>126</width><height>63</height></rect>
+   </property>
+   <property name="text"><string>瞄准点分划：</string></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_UNITCODE">
+   <property name="geometry">
+    <rect><x>173</x><y>89</y><width>91</width><height>28</height></rect>
+   </property>
+   <property name="readOnly"><bool>true</bool></property>
+  </widget>
+  <widget class="QLineEdit" name="IDC_EDIT_FH">
+   <property name="geometry">
+    <rect><x>173</x><y>156</y><width>91</width><height>28</height></rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="IDC_BTN_SENDDATA">
+   <property name="geometry">
+    <rect><x>306</x><y>191</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>发送数据(S)</string></property>
+  </widget>
+  <widget class="QPushButton" name="IDC_Btn_Exit">
+   <property name="geometry">
+    <rect><x>306</x><y>236</y><width>145</width><height>33</height></rect>
+   </property>
+   <property name="text"><string>Exit(&amp;E)</string></property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

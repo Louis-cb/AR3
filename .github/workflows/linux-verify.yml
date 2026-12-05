@@ -1,0 +1,62 @@
+name: linux-verify
+
+# Goal: verify on cloud Ubuntu that the Qt port starts (GUI) and loads the map.
+on:
+  push:
+    paths:
+      - 'PzAppQt/**'
+      - '.github/workflows/**'
+  workflow_dispatch:
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Qt5
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential qtbase5-dev qt5-qmake qtbase5-dev-tools \
+            libqt5serialport5-dev libqt5sql5-sqlite \
+            libgl1-mesa-dev libegl1-mesa-dev fonts-wqy-zenhei
+
+      - name: Build
+        run: |
+          set -euo pipefail
+          PRO=$(find . -name PzAppQt.pro -print -quit)
+          ROOT=$(dirname "$PRO")
+          echo "ROOT=$ROOT"
+          mkdir -p "$ROOT/build-ci"
+          cd "$ROOT/build-ci"
+          qmake ../PzAppQt.pro CONFIG+=release
+          make -j"$(nproc)"
+          test -x ./PzAppQt
+
+      - name: Headless GUI and map smoke test
+        run: |
+          set -euo pipefail
+          PRO=$(find . -name PzAppQt.pro -print -quit)
+          ROOT=$(dirname "$PRO")
+          EXE="$ROOT/build-ci/PzAppQt"
+          export QT_QPA_PLATFORM=offscreen
+          export PZ_DATA_DIR="$ROOT/data"
+          export PZ_SMOKE_WKS="$ROOT/data/map/Rwanda_ci.wks"
+          export PZ_SMOKE_PNG="$ROOT/build-ci/smoke_map.png"
+          "$EXE" 2>&1 | tee "$ROOT/build-ci/smoke.log"
+          echo "--- verify ---"
+          test -s "$PZ_SMOKE_PNG"
+          grep -q "RESULT OK" "$ROOT/build-ci/smoke.log"
+          file "$PZ_SMOKE_PNG"
+
+      - name: Upload screenshot and log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-smoke
+          path: |
+            PzAppQt/build-ci/smoke_map.png
+            PzAppQt/build-ci/smoke.log
+          if-no-files-found: warn
